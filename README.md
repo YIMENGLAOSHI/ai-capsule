@@ -1,5 +1,10 @@
 # Capsule — AI 产物复现胶囊
 
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-11 · 9 次提交 · **独立工具产品**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 > 把「它怎么来的」和「它是什么」封在一起。半年后换台机器，还能原样再出一份。
 
 ## 一句话
