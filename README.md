@@ -31,7 +31,7 @@ cd ai-capsule
 
 ```bash
 python -m capsule.cli run --out artifacts/report -- \
-    python tools/make_report.py --out artifacts/report --title 季度报告
+    python examples/gen_demo.py --out artifacts/report --title 季度报告
 ```
 
 `run` 干三件事：执行命令、把命令里的输出目录换成 `{{OUT}}` 占位符、把配方写进
@@ -106,7 +106,7 @@ python -m capsule.cli replay report.capsule --work-dir /tmp/replay
 ## 判据测试
 
 ```bash
-python -m unittest discover -s tests -v    # 23 项，零外部依赖
+python -m unittest discover -s tests -v    # 24 项，零外部依赖
 # 或 python -m pytest tests -q（若已装 pytest）
 ```
 
