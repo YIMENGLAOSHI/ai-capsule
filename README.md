@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-11 · 9 次提交 · **独立工具产品**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/ai-capsule/commits/main) · **独立工具产品**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 > 把「它怎么来的」和「它是什么」封在一起。半年后换台机器，还能原样再出一份。
 
@@ -21,7 +21,7 @@ CertOps 回答「谁签了字」；Capsule 回答「怎么再造一份」。
 零外部依赖，Python 3.10+ 即可：
 
 ```bash
-git clone https://github.com/yimeng2026/ai-capsule.git
+git clone https://github.com/YIMENGLAOSHI/ai-capsule.git
 cd ai-capsule
 ```
 
@@ -145,11 +145,11 @@ MIT License.
 
 | 项目 | 关系 |
 |---|---|
-| [garden-benchmark](https://github.com/yimeng2026/garden-benchmark) | 可审计基准集 |
-| [PFE](https://github.com/yimeng2026/PFE) | 精密拟合工程 |
+| [garden-benchmark](https://github.com/YIMENGLAOSHI/garden-benchmark) | 可审计基准集 |
+| [PFE](https://github.com/YIMENGLAOSHI/PFE) | 精密拟合工程 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
 
 ---
 
-**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+**跨线连接层**：[映射表](https://github.com/YIMENGLAOSHI/garden-crosswalk) · [领域模板](https://github.com/YIMENGLAOSHI/garden-templates) · [端到端演示](https://github.com/YIMENGLAOSHI/garden-demo) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
